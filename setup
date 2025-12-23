@@ -1,0 +1,11 @@
+#!/bin/bash
+
+set -euo pipefail
+
+if ! command -v chezmoi >/dev/null; then
+
+sh -c "$(curl -fLS get.chezmoi.io) " --init --apply git@github.com:Pallava-Joshi/dotfiles-demo.git
+
+fi
+
+exit
